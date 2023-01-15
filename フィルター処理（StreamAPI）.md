@@ -39,7 +39,7 @@ public class Main {
 ```
 
 ## filter（ラムダ式なし・無名クラスで実装）
-無名クラス：クラスの定義、インスタンス化を一度に行うことができる
+無名クラス（匿名クラス）：クラスの定義、インスタンス化を一度に行うことができる
 ```
 public class Main {
     public static void main(String[] args) {
