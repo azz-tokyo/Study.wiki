@@ -39,6 +39,7 @@ public class Main {
 ```
 
 ## filter（ラムダ式なし・無名クラスで実装）
+無名クラス：クラスの定義、インスタンス化を一度に行うことができる
 ```
 public class Main {
     public static void main(String[] args) {
@@ -76,6 +77,9 @@ public class Main {
 ```
 
 ## filter（ラムダ式）
+ラムダ式：無名クラスからインスタンス化するクラス名やメソッド名を省略したもの<br>
+省略しない書き方は( 引数 ) -> { 処理 }<br>
+引数や戻り値の型は型推論されるので指定不要
 ```
 public class Main {
     public static void main(String[] args) {
