@@ -26,3 +26,7 @@ public class Main {
     }
 }
 ```
+実行結果
+```
+[Sword, Shield, Scarlet, Violet]
+```
