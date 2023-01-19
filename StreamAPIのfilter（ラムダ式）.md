@@ -1,0 +1,33 @@
+## filter（ラムダ式）
+ラムダ式：無名クラスからインスタンス化するクラス名やメソッド名を省略したもの<br>
+省略しない書き方は( 引数 ) -> { 処理 }<br>
+引数や戻り値の型は型推論されるので指定不要
+```
+public class Main {
+    public static void main(String[] args) {
+        List<String> titles = createDate();
+
+        List<String> filtered = titles.stream()
+                .filter(title -> title.length() >= 5)
+                .collect(Collectors.toList());
+        System.out.println(filtered);
+    }
+
+    private static List<String> createDate() {
+        List<String> titles = new ArrayList<>();
+        titles.add("X");
+        titles.add("Y");
+        titles.add("Sword");
+        titles.add("Shield");
+        titles.add("Scarlet");
+        titles.add("Violet");
+        titles.add("Sun");
+        titles.add("Moon");
+        return titles;
+    }
+```
+
+実行結果
+```
+[Sword, Shield, Scarlet, Violet]
+```
